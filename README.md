@@ -8,6 +8,7 @@
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![ESP32](https://shields.io)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
@@ -50,15 +51,15 @@
 <details>
 <summary>🎨 Frontend</summary>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square\&logo=bootstrap\&logoColor=white)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Bootstrap](https://shields.io)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square\&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)
+![React](https://shields.io)
+![Next.js](https://shields.io)
 
 ![OWL](https://img.shields.io/badge/OWL-875A7B?style=flat-square)
 ![QWeb](https://img.shields.io/badge/QWeb-Odoo-714B67?style=flat-square)
@@ -68,29 +69,45 @@
 <details>
 <summary>⚙️ Backend & APIs</summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square\&logo=odoo\&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://shields.io)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 ![JSON-RPC](https://img.shields.io/badge/JSON--RPC-000000?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
+![Postman](https://shields.io)
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square\&logo=expo\&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square\&logo=electron\&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://shields.io)
+![Electron](https://shields.io)
+
+</details>
+
+<details>
+<summary>📡 IoT, Hardware & Embedded Systems</summary>
+
+![ESP32](https://shields.io)
+![C++](https://shields.io)
+![MicroPython](https://shields.io)
+![Arduino](https://shields.io)
+![PlatformIO](https://shields.io)
+
+![MQTT](https://shields.io)
+![I2C / One-Wire](https://shields.io)
+![Arduino Cloud](https://shields.io)
+![Blynk IoT](https://shields.io)
 
 </details>
 
 <details>
 <summary>🗄️ Databases</summary>
 
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square\&logo=postgresql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square\&logo=postgresql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square\&logo=sqlite\&logoColor=white)
+![SQL](https://shields.io)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://shields.io)
 
 </details>
 
@@ -149,79 +166,14 @@
 ### 🎬 AI Video Generation
 
 ![Runway](https://img.shields.io/badge/Runway-000000?style=flat-square)
-![Pika Labs](https://img.shields.io/badge/Pika_Labs-FF4F8B?style=flat-square)
-![Synthesia](https://img.shields.io/badge/Synthesia-5B5BD6?style=flat-square)
-
-### 🎙️ AI Voice
-
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square)
-
-### ⚡ AI Automation & Workflows
-
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-### 🧠 AI Productivity
-
-![Notion AI](https://img.shields.io/badge/Notion_AI-000000?style=flat-square&logo=notion&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
-![Airtable AI](https://img.shields.io/badge/Airtable_AI-18BFFF?style=flat-square&logo=airtable&logoColor=white)
+![Pika Labs](https://shields.io)
 
 </details>
 
-<details>
-<summary>☁️ Cloud & DevOps</summary>
+# 🚀 Featured IoT & Hardware Projects
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=flat-square\&logo=gitlab\&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square\&logo=bitbucket\&logoColor=white)
+### 📡 [ESP32 Cloud Sensors Portfolio](https://github.com)
+Progressive collection of **IoT & Embedded Systems** projects built with **ESP32** microcontrollers, integrating digital, analog (`ADC1`), and `I2C` sensors with real-time cloud dashboards and bidirectional automation.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white)
-![Amazon\_S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square\&logo=amazons3\&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=flat-square\&logo=render\&logoColor=white)
-
-</details>
-
-<details>
-<summary>📋 Agile & Project Management</summary>
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square\&logo=jira\&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square\&logo=confluence\&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square\&logo=notion\&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square\&logo=trello\&logoColor=white)
-
-</details>
-
-<details>
-<summary>🎬 Design & Multimedia</summary>
-
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square\&logo=adobephotoshop\&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square\&logo=adobeillustrator\&logoColor=white)
-![InDesign](https://img.shields.io/badge/InDesign-FF3366?style=flat-square\&logo=adobeindesign\&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square\&logo=adobepremierepro\&logoColor=white)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square\&logo=adobeaftereffects\&logoColor=white)
-![Final Cut Pro](https://img.shields.io/badge/Final_Cut_Pro-000000?style=flat-square)
-![Cinema 4D](https://img.shields.io/badge/Cinema_4D-011A6A?style=flat-square)
-![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square)
-
-</details>
-
-
-
-<!--
----
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=convoychat" />
-</a>  -->
+- **Key Builds:** Weather monitoring (`DHT11/22`), motion & door security alerts (`PIR HC-SR501`), smart plant care (`Soil Moisture + LDR`), air quality tracking (`BME280 + MQ-135`), and cloud-controlled relays.
+- **Stack:** `ESP32` · `C++` · `MicroPython` · `MQTT` · `HTTP/REST` · `Arduino Cloud` · `Blynk IoT`
