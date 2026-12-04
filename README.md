@@ -1,3 +1,13 @@
+<p align="left">
+  <a href="https://github.com/LucPinheiro"><b>🏠 Inicio & Stack</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com">🤖 AI & Automation</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.io">⚙️ Odoo & ERP</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com">📂 Todos los Repos</a>
+</p>
+
+---
+
+
 # 👋 Hello World! I'm Lu Pinheiro
 
 🌐 [lucpinheiro.github.io](https://lucpinheiro.github.io)<br>
