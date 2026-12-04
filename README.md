@@ -187,3 +187,11 @@ Progressive collection of **IoT & Embedded Systems** projects built with **ESP32
 
 - **Key Builds:** Weather monitoring (`DHT11/22`), motion & door security alerts (`PIR HC-SR501`), smart plant care (`Soil Moisture + LDR`), air quality tracking (`BME280 + MQ-135`), and cloud-controlled relays.
 - **Stack:** `ESP32` · `C++` · `MicroPython` · `MQTT` · `HTTP/REST` · `Arduino Cloud` · `Blynk IoT`
+
+<p align="left">
+  <a href="https://github.com/LucPinheiro"><b>🏠 Inicio & Stack</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com">🤖 AI & Automation</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.io">⚙️ Odoo & ERP</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com">📂 Todos los Repos</a>
+</p>
+
