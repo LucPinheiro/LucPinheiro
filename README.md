@@ -1,32 +1,16 @@
-<!-- BANNER SUPERIOR CON LOS COLORES DE TU PORTAFOLIO (ÍNDIGO + CIAN) -->
+<!-- BANNER PROPIO (PALETA ÍNDIGO + CIAN DE LUCINHEIRO.GITHUB.IO) -->
 <p align="center">
-  <img src="https://vercel.app" width="100%" alt="Lu Pinheiro Header" />
+  <img src="./banner.svg" width="100%" alt="Lu Pinheiro Portfolio Banner" />
 </p>
 
-<!-- PESTAÑAS DE NAVEGACIÓN ESTILO PORTAFOLIO -->
-<p align="center">
-  <a href="https://github.com/LucPinheiro">
-    <img src="https://shields.io" alt="Inicio" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="AI Portfolio" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Odoo" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="IoT" />
-  </a>
-  <a href="https://lucpinheiro.github.io/">
-    <img src="https://shields.io" alt="Web Portfolio" />
-  </a>
-</p>
+<!-- PESTAÑAS NATIVAS DE NAVEGACIÓN (CERO IMÁGENES EXTERNAS) -->
+
+| [🏠 **Inicio & Stack**](https://github.com) | [🤖 **AI & Automation**](https://github.com) | [⚙️ **Odoo & MesaFlow**](https://github.com) | [📡 **IoT & ESP32**](https://github.com) | [🌐 **Web Portfolio**](https://github.io) |
+| :---: | :---: | :---: | :---: | :---: |
 
 ---
 
-# 👋 Hello World! I'm Lu Pinheiro
-
-🌐 **[lucpinheiro.github.io](https://lucpinheiro.github.io)** &nbsp;•&nbsp; 🤗 **[Hugging Face Models](https://huggingface.co/lupinheiro)** &nbsp;•&nbsp; 💼 **[LinkedIn](https://linkedin.com)**
+🌐 **[lucpinheiro.github.io](https://github.io)** &nbsp;•&nbsp; 🤗 **[Hugging Face Models](https://huggingface.co)** &nbsp;•&nbsp; 💼 **[LinkedIn](https://linkedin.com)** &nbsp;•&nbsp; 🎵 **[SoundCloud](https://soundcloud.com)**
 
 ![Python](https://shields.io)
 ![Java](https://shields.io)
@@ -67,7 +51,7 @@
 ![Logic Pro](https://shields.io)
 ![Pro Tools](https://shields.io)
 
-🎵 Music Projects → [soundcloud.com/lupinheiroofficial](https://soundcloud.com/lupinheiroofficial)
+🎵 Music Projects → [https://soundcloud.com](https://soundcloud.com)
 
 </details>
 
@@ -164,3 +148,20 @@
 
 ### 💬 LLMs & AI Assistants
 ![ChatGPT](https://shields.io)
+![GitHub Copilot](https://shields.io)
+![Gemini](https://shields.io)
+![Claude](https://shields.io)
+![NotebookLM](https://shields.io)
+
+### 🤗 AI Platforms & Generative Media
+[![Hugging Face](https://shields.io)](https://huggingface.co)
+![DALL·E](https://shields.io)
+![Midjourney](https://shields.io)
+![Leonardo AI](https://shields.io)
+![Runway](https://shields.io)
+![Pika Labs](https://shields.io)
+
+</details>
+
+---
+
