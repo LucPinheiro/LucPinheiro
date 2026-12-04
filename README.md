@@ -187,11 +187,20 @@ Progressive collection of **IoT & Embedded Systems** projects built with **ESP32
 
 - **Key Builds:** Weather monitoring (`DHT11/22`), motion & door security alerts (`PIR HC-SR501`), smart plant care (`Soil Moisture + LDR`), air quality tracking (`BME280 + MQ-135`), and cloud-controlled relays.
 - **Stack:** `ESP32` · `C++` · `MicroPython` · `MQTT` · `HTTP/REST` · `Arduino Cloud` · `Blynk IoT`
+---
 
-<p align="left">
-  <a href="https://github.com/LucPinheiro"><b>🏠 Inicio & Stack</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com">🤖 AI & Automation</a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.io">⚙️ Odoo & ERP</a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com">📂 Todos los Repos</a>
+<p align="center">
+  <a href="https://github.com">
+    <img src="https://shields.io🏠_Inicio_&_Stack-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Inicio" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io🤖_AI_&_Automation-6f42c1?style=for-the-badge&logo=openai&logoColor=white" alt="AI Portfolio" />
+  </a>
+  <a href="https://github.io">
+    <img src="https://shields.io⚙️_Odoo_&_ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io📂_Todos_los_Repos-0969da?style=for-the-badge&logo=git&logoColor=white" alt="Repositorios" />
+  </a>
 </p>
 
